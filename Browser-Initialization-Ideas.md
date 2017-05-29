@@ -5,19 +5,19 @@ First parameter is always the browser name: `:firefox`, `:ff`, `:chrome`, `:ie`,
 Second parameter is a Hash
 
 Allowed keys:
-* `:listener` with value that is an instance of `Selenium::WebDriver::Support::BlockEventListener` or `Selenium::WebDriver::Support::AbstractEventListener`
-* `:http_client` with value that is an instance of a subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`
+* `:listener` (`Selenium::WebDriver::Support::BlockEventListener` or `Selenium::WebDriver::Support::AbstractEventListener`)
+* `:http_client` (subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`)
   * `:open_timeout`
   * `:read_timeout`
-  * `:proxy`
-* `:url` with value that is an instance of `URI::HTTP` or `String`, including port and path information to the desired selenium server
-* `:proxy` with value that is an instance of `Selenium::WebDriver::Proxy`
-* `:driver_opts` with value that is an instance of a `Hash`
+  * `:proxy` (`Selenium::WebDriver::Proxy`)
+* `:url` (`URI::HTTP` or `String`); includes full port and path information to the desired selenium server
+* `:proxy` with value that is an instance of 
+* `:driver_opts` (`Hash`)
   * `:path`
   * `:host`
   * `:port`
-  * `:args`
-  * various driver specific values
+  * `:args` ([`String`])
+  * various driver specific values (to generate `:args`
 * `:browser_opts` with value that is a hash
   * `:version`
   * `:platform`
