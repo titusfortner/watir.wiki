@@ -11,7 +11,6 @@ Second parameter is a `Hash` with Allowed keys:
 * `:url` (`URI::HTTP` or `String`); includes full port and path information to the desired selenium server
 * `:driver_opts` (`Hash`)
   * `:path`
-  * `:host`
   * `:port`
   * `:args` ([`String`])
   * various driver specific values (to generate `:args`)
