@@ -1,4 +1,6 @@
 Don't reference `:remote` any longer.
+Don't have to initialize `Selenium::WebDriver::Remote::Capabilities` in order to use Watir
+Don't have to initialize `Selenium::WebDriver::Remote::Http::Default` in order to set client timeout
 
 First parameter is always the browser name: `:firefox`, `:ff`, `:chrome`, `:ie`, `:internet_explorer`, `:edge`, `:microsoft_edge`, `:phantomjs`
 
