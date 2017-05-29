@@ -9,7 +9,6 @@ Allowed keys:
 * `:http_client` with value that is an instance of a subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`
   * `:open_timeout`
   * `:read_timeout`
-  * `:timeout`
   * `:proxy`
 * `:url` with value that is an instance of `URI::HTTP` or `String`, including port and path information to the desired selenium server
 * `:proxy` with value that is an instance of `Selenium::WebDriver::Proxy`
