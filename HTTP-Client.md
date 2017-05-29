@@ -1,4 +1,4 @@
-Subclass `Selenium::WebDriver::Remote::Http::Persistent`
+Implement `Watir::HttpClent` as a subclass of `Selenium::WebDriver::Remote::Http::Persistent`
 
 Initialize with keyword params for:
   * `:open_timeout`
