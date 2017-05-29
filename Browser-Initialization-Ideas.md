@@ -11,7 +11,6 @@ Allowed keys:
   * `:read_timeout`
   * `:proxy` (`Selenium::WebDriver::Proxy`)
 * `:url` (`URI::HTTP` or `String`); includes full port and path information to the desired selenium server
-* `:proxy` with value that is an instance of 
 * `:driver_opts` (`Hash`)
   * `:path`
   * `:host`
