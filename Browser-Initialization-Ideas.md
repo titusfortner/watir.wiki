@@ -6,7 +6,11 @@ Second parameter is a Hash
 
 Allowed keys:
 * `:listener` with value that is an instance of `Selenium::WebDriver::Support::BlockEventListener` or `Selenium::WebDriver::Support::AbstractEventListener`
-* `:http_client` with value that is an instance of a subclass of `Selenium::WebDriver::Remote::Http::Common`
+* `:http_client` with value that is an instance of a subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`
+  * `:open_timeout`
+  * `:read_timeout`
+  * `:timeout`
+  * `:proxy`
 * `:url` with value that is an instance of `URI::HTTP` or `String`, including port and path information to the desired selenium server
 * `:proxy` with value that is an instance of `Selenium::WebDriver::Proxy`
 * `:driver_opts` with value that is an instance of a `Hash`
@@ -22,10 +26,9 @@ Allowed keys:
   * `:page_load_strategy`
   * `:accessibility_checks`
   * `:profile`
-  * `:timeouts`
-    * `:implicit`
-    * `:page_load`
-    * `:script`
+  * `:implicit_timeout`
+  * `:page_load_timeout`
+  * `:script_timeout`
   * `:binary`
   * `:args`
   * `:prefs`
