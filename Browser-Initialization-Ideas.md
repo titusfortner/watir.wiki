@@ -16,7 +16,7 @@ Allowed keys:
   * `:host`
   * `:port`
   * `:args` ([`String`])
-  * various driver specific values (to generate `:args`
+  * various driver specific values (to generate `:args`)
 * `:browser_opts` with value that is a hash
   * `:version`
   * `:platform`
