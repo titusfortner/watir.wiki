@@ -6,10 +6,7 @@ First parameter is always the browser name: `:firefox`, `:ff`, `:chrome`, `:ie`,
 
 Second parameter is a `Hash` with Allowed keys:
 * `:listener` (`Selenium::WebDriver::Support::BlockEventListener` or `Selenium::WebDriver::Support::AbstractEventListener`)
-* `:http_client` (subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`)
-  * `:open_timeout`
-  * `:read_timeout`
-  * `:proxy` (`Selenium::WebDriver::Proxy`)
+* `:http_client` (`Watir::HttpClient`)
 * `:url` (`URI::HTTP` or `String`); includes full port and path information to the desired selenium server
 * `:driver_opts` (`Hash`)
   * `:path`
