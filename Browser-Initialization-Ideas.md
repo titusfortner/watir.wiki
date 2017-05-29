@@ -2,9 +2,7 @@ Don't reference `:remote` any longer.
 
 First parameter is always the browser name: `:firefox`, `:ff`, `:chrome`, `:ie`, `:internet_explorer`, `:edge`, `:microsoft_edge`, `:phantomjs`
 
-Second parameter is a Hash
-
-Allowed keys:
+Second parameter is a `Hash` with Allowed keys:
 * `:listener` (`Selenium::WebDriver::Support::BlockEventListener` or `Selenium::WebDriver::Support::AbstractEventListener`)
 * `:http_client` (subclass of `Selenium::WebDriver::Remote::Http::Common` or a `Hash`)
   * `:open_timeout`
